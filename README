@@ -1,0 +1,7 @@
+# agentic-rules
+
+Shared Claude Code rules, kept as plain markdown. Claude Code loads `.claude/rules/**/*.md` automatically, so a project mounts this repository inside its rules directory:
+
+    git submodule add -b main git@github.com:Tesla2000/agentic-rules.git .claude/rules/shared
+
+Rules with `paths:` frontmatter load only when matching files are in play. Project-specific rules stay next to this submodule in `.claude/rules/`. This file is named `README` without an extension so it is not loaded as a rule.
